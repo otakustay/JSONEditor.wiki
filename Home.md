@@ -10,4 +10,4 @@ http://216.24.195.182/JSONVisualizer/home
 
 ### JSONEditor介绍
 
-* [介绍及特性](Introduction)
+* [介绍及特性](wiki/Introduction)
