@@ -14,6 +14,6 @@ http://216.24.195.182/JSONVisualizer/home
 
 ## 开发人员手册
 
-### 基础部分
+### 基础对象
 
 * [将对象可视化 - `Visualizer`类型](wiki/dev-Visualizer)
