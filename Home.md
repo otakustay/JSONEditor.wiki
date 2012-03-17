@@ -1,1 +1,13 @@
-Welcome to the JSONEditor wiki!
+# JSONEditor
+
+## 相关资源
+
+### 演示地址
+
+http://216.24.195.182/JSONVisualizer/home
+
+该地址始终保持几乎最新代码的演示效果。
+
+### JSONEditor介绍
+
+* [介绍及特性](Introduction)
